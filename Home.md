@@ -1,1 +1,68 @@
-HHEANJNAZM-eyJsaWNlbnNlSWQiOiJISEVBTkpOQVpNIiwibGljZW5zZWVOYW1lIjoiTW9iaWxlVG9vbmciLCJhc3NpZ25lZU5hbWUiOiLqsJUg64yA7ZuIIiwiYXNzaWduZWVFbWFpbCI6ImRhZWhvb24ua2FuZ0B0cmF2ZWwtd2FsbGV0LmNvbSIsImxpY2Vuc2VSZXN0cmljdGlvbiI6IiIsImNoZWNrQ29uY3VycmVudFVzZSI6dHJ1ZSwicHJvZHVjdHMiOlt7ImNvZGUiOiJEUE4iLCJmYWxsYmFja0RhdGUiOiIyMDIzLTA4LTEwIiwicGFpZFVwVG8iOiIyMDI0LTA4LTA5IiwiZXh0ZW5kZWQiOmZhbHNlfSx7ImNvZGUiOiJEQiIsImZhbGxiYWNrRGF0ZSI6IjIwMjMtMDgtMTAiLCJwYWlkVXBUbyI6IjIwMjQtMDgtMDkiLCJleHRlbmRlZCI6ZmFsc2V9LHsiY29kZSI6IlBTIiwiZmFsbGJhY2tEYXRlIjoiMjAyMy0wOC0xMCIsInBhaWRVcFRvIjoiMjAyNC0wOC0wOSIsImV4dGVuZGVkIjpmYWxzZX0seyJjb2RlIjoiSUkiLCJmYWxsYmFja0RhdGUiOiIyMDIzLTA4LTEwIiwicGFpZFVwVG8iOiIyMDI0LTA4LTA5IiwiZXh0ZW5kZWQiOmZhbHNlfSx7ImNvZGUiOiJSU0MiLCJmYWxsYmFja0RhdGUiOiIyMDIzLTA4LTEwIiwicGFpZFVwVG8iOiIyMDI0LTA4LTA5IiwiZXh0ZW5kZWQiOnRydWV9LHsiY29kZSI6IkdPIiwiZmFsbGJhY2tEYXRlIjoiMjAyMy0wOC0xMCIsInBhaWRVcFRvIjoiMjAyNC0wOC0wOSIsImV4dGVuZGVkIjpmYWxzZX0seyJjb2RlIjoiRE0iLCJmYWxsYmFja0RhdGUiOiIyMDIzLTA4LTEwIiwicGFpZFVwVG8iOiIyMDI0LTA4LTA5IiwiZXh0ZW5kZWQiOmZhbHNlfSx7ImNvZGUiOiJSU0YiLCJmYWxsYmFja0RhdGUiOiIyMDIzLTA4LTEwIiwicGFpZFVwVG8iOiIyMDI0LTA4LTA5IiwiZXh0ZW5kZWQiOnRydWV9LHsiY29kZSI6IkRTIiwiZmFsbGJhY2tEYXRlIjoiMjAyMy0wOC0xMCIsInBhaWRVcFRvIjoiMjAyNC0wOC0wOSIsImV4dGVuZGVkIjpmYWxzZX0seyJjb2RlIjoiUEMiLCJmYWxsYmFja0RhdGUiOiIyMDIzLTA4LTEwIiwicGFpZFVwVG8iOiIyMDI0LTA4LTA5IiwiZXh0ZW5kZWQiOmZhbHNlfSx7ImNvZGUiOiJSQyIsImZhbGxiYWNrRGF0ZSI6IjIwMjMtMDgtMTAiLCJwYWlkVXBUbyI6IjIwMjQtMDgtMDkiLCJleHRlbmRlZCI6ZmFsc2V9LHsiY29kZSI6IkNMIiwiZmFsbGJhY2tEYXRlIjoiMjAyMy0wOC0xMCIsInBhaWRVcFRvIjoiMjAyNC0wOC0wOSIsImV4dGVuZGVkIjpmYWxzZX0seyJjb2RlIjoiV1MiLCJmYWxsYmFja0RhdGUiOiIyMDIzLTA4LTEwIiwicGFpZFVwVG8iOiIyMDI0LTA4LTA5IiwiZXh0ZW5kZWQiOmZhbHNlfSx7ImNvZGUiOiJSRCIsImZhbGxiYWNrRGF0ZSI6IjIwMjMtMDgtMTAiLCJwYWlkVXBUbyI6IjIwMjQtMDgtMDkiLCJleHRlbmRlZCI6ZmFsc2V9LHsiY29kZSI6IlJTMCIsImZhbGxiYWNrRGF0ZSI6IjIwMjMtMDgtMTAiLCJwYWlkVXBUbyI6IjIwMjQtMDgtMDkiLCJleHRlbmRlZCI6ZmFsc2V9LHsiY29kZSI6IlJNIiwiZmFsbGJhY2tEYXRlIjoiMjAyMy0wOC0xMCIsInBhaWRVcFRvIjoiMjAyNC0wOC0wOSIsImV4dGVuZGVkIjpmYWxzZX0seyJjb2RlIjoiQUMiLCJmYWxsYmFja0RhdGUiOiIyMDIzLTEyLTMxIiwicGFpZFVwVG8iOiIyMDIzLTA4LTA5IiwiZXh0ZW5kZWQiOmZhbHNlfSx7ImNvZGUiOiJSU1YiLCJmYWxsYmFja0RhdGUiOiIyMDIzLTA4LTEwIiwicGFpZFVwVG8iOiIyMDI0LTA4LTA5IiwiZXh0ZW5kZWQiOnRydWV9LHsiY29kZSI6IkRDIiwiZmFsbGJhY2tEYXRlIjoiMjAyMy0wOC0xMCIsInBhaWRVcFRvIjoiMjAyNC0wOC0wOSIsImV4dGVuZGVkIjpmYWxzZX0seyJjb2RlIjoiUlNVIiwiZmFsbGJhY2tEYXRlIjoiMjAyMy0wOC0xMCIsInBhaWRVcFRvIjoiMjAyNC0wOC0wOSIsImV4dGVuZGVkIjpmYWxzZX0seyJjb2RlIjoiRFAiLCJmYWxsYmFja0RhdGUiOiIyMDIzLTA4LTEwIiwicGFpZFVwVG8iOiIyMDI0LTA4LTA5IiwiZXh0ZW5kZWQiOnRydWV9LHsiY29kZSI6IlBEQiIsImZhbGxiYWNrRGF0ZSI6IjIwMjMtMDgtMTAiLCJwYWlkVXBUbyI6IjIwMjQtMDgtMDkiLCJleHRlbmRlZCI6dHJ1ZX0seyJjb2RlIjoiUFNJIiwiZmFsbGJhY2tEYXRlIjoiMjAyMy0xMi0zMSIsInBhaWRVcFRvIjoiMjAyNC0wOC0wOSIsImV4dGVuZGVkIjp0cnVlfSx7ImNvZGUiOiJQQ1dNUCIsInBhaWRVcFRvIjoiMjAyNC0wOC0wOSIsImV4dGVuZGVkIjp0cnVlfSx7ImNvZGUiOiJSUyIsImZhbGxiYWNrRGF0ZSI6IjIwMjMtMDgtMTAiLCJwYWlkVXBUbyI6IjIwMjQtMDgtMDkiLCJleHRlbmRlZCI6dHJ1ZX1dLCJtZXRhZGF0YSI6IjAxMjAyMzA4MTdDUEFBMDEwMDA4IiwiaGFzaCI6IjQ4NTU2NDE5LzIwMDg4MzczOi0zNjQxNTM4OTUiLCJncmFjZVBlcmlvZERheXMiOjcsImF1dG9Qcm9sb25nYXRlZCI6dHJ1ZSwiaXNBdXRvUHJvbG9uZ2F0ZWQiOnRydWV9-NXhe3quDD/fpZtkK3rtLrgjc6PfIqgAXtVzutuNRscS4k7gqL4QwG2Il5/EmValFaLTwEXZBPVbL7NEnydTQ0NlQveN2sqIQrAm8MyyoNQJ67JW4BffPz2mG1oKXHE+07JuLZWU9d3dxQCaQmxxtWj3VigojRekhj1Ukt8xPfoGb8EXufwAwilOcGzhTn41GUcLBXHA7zj2ZuYkgNBg0aCj4ttLLVo5AgtwqELm0/ycoNO18SirVJ7QvjbCI9ij9XiMIwzvxSOFR6LH10trQRSY/YNxrW67MQJJjoJW84Do+nesFdENq6SvQclhPsR4aYAxK77yqYp8Dr4YdOyBC8A==-MIIETDCCAjSgAwIBAgIBDzANBgkqhkiG9w0BAQsFADAYMRYwFAYDVQQDDA1KZXRQcm9maWxlIENBMB4XDTIyMTAxMDE2MDU0NFoXDTI0MTAxMTE2MDU0NFowHzEdMBsGA1UEAwwUcHJvZDJ5LWZyb20tMjAyMjEwMTAwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQC/W3uCpU5M2y48rUR/3fFR6y4xj1nOm3rIuGp2brELVGzdgK2BezjnDXpAxVDw5657hBkAUMoyByiDs2MgmVi9IcqdAwpk988/Daaajq9xuU1of59jH9eQ9c3BmsEtdA4boN3VpenYKATwmpKYkJKVc07ZKoXL6kSyZuF7Jq7HoQZcclChbF75QJPGbri3cw9vDk/e46kuzfwpGftvl6+vKibpInO6Dv0ocwImDbOutyZC7E+BwpEm1TJZW4XovMBegHhWC04cJvpH1u98xoR94ichw0jKhdppywARe43rGU96163RckIuFmFDQKZV9SMUrwpQFu4Z2D5yTNqnlLRfAgMBAAGjgZkwgZYwCQYDVR0TBAIwADAdBgNVHQ4EFgQU5FZqQ4gnVc+inIeZF+o3ID+VhcEwSAYDVR0jBEEwP4AUo562SGdCEjZBvW3gubSgUouX8bOhHKQaMBgxFjAUBgNVBAMMDUpldFByb2ZpbGUgQ0GCCQDSbLGDsoN54TATBgNVHSUEDDAKBggrBgEFBQcDATALBgNVHQ8EBAMCBaAwDQYJKoZIhvcNAQELBQADggIBANLG1anEKid4W87vQkqWaQTkRtFKJ2GFtBeMhvLhIyM6Cg3FdQnMZr0qr9mlV0w289pf/+M14J7S7SgsfwxMJvFbw9gZlwHvhBl24N349GuthshGO9P9eKmNPgyTJzTtw6FedXrrHV99nC7spaY84e+DqfHGYOzMJDrg8xHDYLLHk5Q2z5TlrztXMbtLhjPKrc2+ZajFFshgE5eowfkutSYxeX8uA5czFNT1ZxmDwX1KIelbqhh6XkMQFJui8v8Eo396/sN3RAQSfvBd7Syhch2vlaMP4FAB11AlMKO2x/1hoKiHBU3oU3OKRTfoUTfy1uH3T+t03k1Qkr0dqgHLxiv6QU5WrarR9tx/dapqbsSmrYapmJ7S5+ghc4FTWxXJB1cjJRh3X+gwJIHjOVW+5ZVqXTG2s2Jwi2daDt6XYeigxgL2SlQpeL5kvXNCcuSJurJVcRZFYUkzVv85XfDauqGxYqaehPcK2TzmcXOUWPfxQxLJd2TrqSiO+mseqqkNTb3ZDiYS/ZqdQoGYIUwJqXo+EDgqlmuWUhkWwCkyo4rtTZeAj+nP00v3n8JmXtO30Fip+lxpfsVR3tO1hk4Vi2kmVjXyRkW2G7D7WAVt+91ahFoSeRWlKyb4KcvGvwUaa43fWLem2hyI4di2pZdr3fcYJ3xvL5ejL3m14bKsfoOv
+```
+# API 호출 제한 기능 클래스
+# frozen_string_literal: true
+
+module Rack
+  class Attack
+    class Cache
+      def key_and_expiry(unprefixed_key, period)
+        @last_epoch_time = Time.now.to_i
+        # Add 1 to expires_in to avoid timing error: https://git.io/i1PHXA
+        # 위 이슈에 대해서 아직
+        expires_in = period
+        ["#{prefix}:#{unprefixed_key}", expires_in]
+      end
+    end
+
+    module StoreProxy
+      class RedisCacheStoreProxy < BaseProxy
+        def self.handle?(store)
+          store.class.name == "ActiveSupport::Cache::RedisCacheStore"
+        end
+
+        def increment(name, amount = 1, **options)
+          count = redis.incrby(name, amount)
+          Rails.logger.info("[RACK ATTACK] incrby#{name}, #{count}")
+          if count == 1 && options[:expires_in]
+            Rails.logger.info("[RACK ATTACK] expire #{name}, #{count}")
+            redis.expire(name, options[:expires_in].to_i)
+          end
+          count
+        end
+      end
+    end
+  end
+end
+
+class Rack::Attack
+  # 서버 구동 시 레디스 연결(X connection pool)
+  Rack::Attack.cache.store = ActiveSupport::Cache::RedisCacheStore.new(url: ENV["TOONG_RATE_LIMITER_REDIS_URL"])
+
+  # /api/{version} 은 중요한 패스가 아니라고 판단하여 정규식 패턴에서 제외
+
+  post_patterns = [
+    /^.*(users\/)([0-9]*\/)(card_wallet\/)([A-Z]*\/)(charge\/?)$/,
+    /^.*(users\/)([0-9]*\/)(card_wallet\/)([A-Z]*\/)(refund\/?)$/,
+    /^.*(users\/)([0-9]*\/)(card)$/
+  ]
+
+  delete_patterns = [
+    /^.*(users\/)([0-9]*\/)(card\/)([0-9]*)$/
+  ]
+
+  # 1초동안 1건의 충전/환불 요청만 허용
+  # redis set value => rack::attack:27933237:request by ip:post:/api/v2/users/{user_id}/card_wallet/{currency}/charge:{remote_addr}
+  Rack::Attack.throttle('request by ip', limit: 1, period: 1.second) do | request |
+    if request.post? || request.delete?
+      message = "#{request.request_method}:#{request.path}:#{request.ip}"
+      Rails.logger.debug(message)
+      message
+    end
+  end
+
+  Rack::Attack.throttled_responder = lambda do | request |
+    [429, {}, [JSON.generate({"code" => "3000", "message" => "너무 많은 요청을 보냈습니다.", "debug_message" => "Too Many Request, #{request.path}"})]]
+  end
+end
+
+```
