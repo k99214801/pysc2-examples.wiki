@@ -1,51 +1,48 @@
-[ruby@rail4 ~]$ systemctl status passenger
-● passenger.service - Passenger Standalone Application Server
-   Loaded: loaded (/usr/lib/systemd/system/passenger.service; enabled; vendor preset: disabled)
-   Active: active (running) since Mon 2023-08-21 18:12:07 KST; 2 days ago
-  Process: 144796 ExecStop=/usr/local/rvm/gems/ruby-2.6.5/gems/passenger-6.0.12/bin/passenger stop --pid-file /home/ruby/travelwallet_server/passenger.80.pid (code=exited, status=0/SUCCESS)
-  Process: 144821 ExecStart=/usr/local/rvm/gems/ruby-2.6.5/gems/passenger-6.0.12/bin/passenger start --daemonize --instance-registry-dir /tmp --environment production --nginx-config-template /home/ruby/travelwallet_server/nginx.conf.erb (code=exited, status=0/SUCCESS)
-   CGroup: /system.slice/passenger.service
-           ├─144827 Passenger watchdog
-           ├─144830 Passenger core
-           ├─144857 nginx: master process /usr/local/rvm/gems/ruby-2.6.5/gems/passenger-6.0.12/build...
-           ├─144858 nginx: worker process
-           ├─144861 nginx: worker process
-           ├─144862 nginx: worker process
-           ├─144863 nginx: worker process
-           ├─144864 nginx: worker process
-           ├─144865 nginx: worker process
-           ├─144866 nginx: worker process
-           ├─144867 nginx: worker process
-           ├─144871 /usr/local/rvm/gems/ruby-2.6.5/gems/passenger-6.0.12/buildout/support-binaries/P...
-           ├─144960 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145004 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145124 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145234 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145371 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145481 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145542 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145561 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145581 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145600 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145628 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145647 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145666 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145686 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145715 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145734 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145753 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145773 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145794 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145813 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145833 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145853 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145872 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145899 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145926 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145951 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─145974 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─146012 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─146041 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─146062 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           ├─146081 Passenger RubyApp: /home/ruby/travelwallet_server (production)
-           └─146101 Passenger RubyApp: /home/ruby/travelwallet_server (production)
+~ ab -n 100 -c 100 -p sms.json -T 'application/json' 'http://staging.travel-wallet.com/api/v4/verification_sms'
+This is ApacheBench, Version 2.3 <$Revision: 1901567 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking staging.travel-wallet.com (be patient).....done
+
+
+Server Software:
+Server Hostname:        staging.travel-wallet.com
+Server Port:            80
+
+Document Path:          /api/v4/verification_sms
+Document Length:        106 bytes
+
+Concurrency Level:      100
+Time taken for tests:   0.445 seconds
+Complete requests:      100
+Failed requests:        99
+   (Connect: 0, Receive: 0, Length: 99, Exceptions: 0)
+Non-2xx responses:      99
+Total transferred:      27478 bytes
+Total body sent:        38300
+HTML transferred:       12877 bytes
+Requests per second:    224.53 [#/sec] (mean)
+Time per request:       445.368 [ms] (mean)
+Time per request:       4.454 [ms] (mean, across all concurrent requests)
+Transfer rate:          60.25 [Kbytes/sec] received
+                        83.98 kb/s sent
+                        144.23 kb/s total
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        4    6   1.4      6      10
+Processing:    56   71  29.7     69     361
+Waiting:       56   71  28.7     69     351
+Total:         64   77  29.4     74     365
+
+Percentage of the requests served within a certain time (ms)
+  50%     74
+  66%     77
+  75%     78
+  80%     78
+  90%     80
+  95%     81
+  98%     85
+  99%    365
+ 100%    365 (longest request)
