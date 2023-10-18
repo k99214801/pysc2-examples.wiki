@@ -1,6 +1,3 @@
 ```
-41d02841-df1e-477e-b094-aad5f0eaa204
-tA8KjfR3vo4NZV3UeaudvyZn
-121110001179876240738591
-1371165
+[CARD_PROCESSOR_AGENT] REQUEST : Header({:"Content-Type"=>"application/json;charset=UTF-8"}), POST /processor/v1.0/wooricard/members:mig?=>{:accountHolderIdentifier=>194257}, Response({:code=>0, :message=>"정상 처리 되었습니다."}
 ```
