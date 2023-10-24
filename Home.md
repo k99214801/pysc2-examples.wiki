@@ -1,1 +1,3 @@
-ㅁㅁ
+```
+D, [2023-10-23T17:11:54.601553 #203041] DEBUG -- : [PREPAID_BANK_AGENT] REQUEST : Header({:"Content-Type"=>"application/json;charset=UTF-8"}), POST /prepaid/v1.0/banks/account-inquiry?=>{:bankCodeStd=>"004", :accountNum=>"12121212121212", :birthday=>"101101"}, Response({:code=>0, :message=>"", :data=>{:bank_code_std=>"004", :bank_name=>"KB국민은행", :account_num=>"12121212121212", :name=>"트래블월렛"}}, 실행 시간: 0.1474779024720192초)
+```
