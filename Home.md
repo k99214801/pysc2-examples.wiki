@@ -1,5 +1,3 @@
 ```
-
-
-
+I, [2023-11-13T13:20:45.011760 #5486] INFO -- : [4679245e-92aa-409b-892d-88ec3df5cbf8] [GET] [/api/v5/users/1924474/card_wallet_record] method=GET path=/api/v5/users/1924474/card_wallet_record format=html controller=Api::V5::CardWalletRecordController action=index status=200 duration=11.88 view=0.26 db=3.58 ip=42.72.147.106 time=2023-11-13 13:20:45 +0900 params={"uuid"=>"[FILTERED]", "transfer_type"=>["ALL"], "start_date"=>"Mon Nov 13 08:00:00 GMT+08:00 2023", "end_date"=>"Mon Nov 13 08:00:00 GMT+08:00 2023", "limit"=>"10", "order_type"=>"LATEST", "user_id"=>"1924474"} code=3000 message=일시적인 문제가 발생했습니다.
 ```
