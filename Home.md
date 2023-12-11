@@ -1,4 +1,3 @@
 ```
-서비스용 계정 : app_user / fy-s87CJV%Ya-D
-팀 공용계정 : service / s97_R@XH6Xr)4g
-```
+Writer 주소 : tw-dev-service-aurora.cluster-cogohrcbmdks.ap-northeast-2.rds.amazonaws.com
+Reader 주소 : tw-dev-service-aurora.cluster-ro-cogohrcbmdks.ap-northeast-2.rds.amazonaws.com ```
