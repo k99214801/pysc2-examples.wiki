@@ -1,3 +1,2 @@
 ```
-{:code=>5000, :message=>"알 수 없는 오류입니다. 잠시 후 다시 시도해 주세요.", :debug_message=>"1, Unrecognized token 'upstream': was expecting (JSON String, Number, Array, Object or token 'null', 'true' or 'false')\n at [Source: (byte[])\"upstream connect error or disconnect/reset before headers. reset reason: remote connection failure, transport failure reason: delayed connect error: 111\"; line: 1, column: 10] reading GET http://relay-dev-openbanking.travel-wallet.com/v2.0/account/list?user_seq_no=1101008334&include_cancel_yn=N&sort_order=D"}
 ```
