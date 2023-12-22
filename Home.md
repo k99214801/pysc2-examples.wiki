@@ -1,5 +1,3 @@
 ```
-1176093
-5502530d27628a94
-iceKYu4xqmeKj32EyLxX34UJ
+D, [2023-11-21T22:06:46.082991 #75619] DEBUG -- : [ed5382bd-bc9b-419e-a4d6-d946f92da9e8] [POST] [/api/v4/users/2133203/check_penny_code/request] [PREPAID_WALLET_AGENT] REQUEST : Header({:"Content-Type"=>"application/json;charset=UTF-8"}), POST /prepaid/v1.0/wallets/766195/accounts?=>{:bankCodeStd=>"090", :accountNum=>"3333024695527", :birthday=>"1991-10-16"}, Response({:code=>0, :message=>"", :data=>{:fintech_num=>"121110001179877532776940", :user_seq_num=>"1006793014", :bank_std_code=>"090", :bank_name=>"카카오뱅크", :savings_bank_name=>"", :account_num=>"3333024695527", :api_tran_id=>"f772e96c-2895-4c3e-8ccd-074c0218865e", :api_tran_dtm=>"20231121220645986", :bank_tran_id=>"K211100011UF16Y1KCX1", :bank_tran_date=>"20231121", :bank_code_tran=>"090", :bank_rsp_code=>"000", :bank_rsp_message=>"", :payer_num=>"20231121366983451079", :account_type=>"1", :transfer_bank_tran_id=>"K211100011UF16Y1KCX1", :transfer_bank_tran_date=>"20231121"}}, 실행 시간: 0.4506054073572159초)
 ```
