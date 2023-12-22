@@ -1,3 +1,5 @@
 ```
-(https://github.travel-wallet.com/Backend/travelwallet-cron-tasks/issues/3)
+1176093
+5502530d27628a94
+iceKYu4xqmeKj32EyLxX34UJ
 ```
