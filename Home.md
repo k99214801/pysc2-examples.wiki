@@ -1,3 +1,11 @@
-```
 
+```
+ARS 요청 (/sol/gateway/ars_app.jsp)
+D, [2024-01-04T19:11:34.668095 #157033] DEBUG -- : {"Content-Type"=>"application/x-www-form-urlencoded; charset=UTF-8", "User-Agent"=>"Faraday v0.15.4", "Traceparent"=>"00-4622bdf3998ec5c34ed70107f5bb82ce-13adfd57f50597a1-01", "Tracestate"=>"es=s:1.0", "Elastic-Apm-Traceparent"=>"00-4622bdf3998ec5c34ed70107f5bb82ce-13adfd57f50597a1-01"}, body="JSONData={\"SECR_KEY\":\"UgM4MrHcgcIEqobSlc9F\",\"TR_CD\":\"2300\",\"ORG_CD\":\"20121\",\"TXT_NO\":\"20121191134E2ZL\",\"ENC_YN\":\"Y\",\"ENC_DATA\":\"B91998A57C0a41925196347fa451774fc0dc446b8d4c35dfb6578bd36296babdac768f93f761f22a6f415a3a3d8df971f1f7bcbad5253393a260401685f9063b2008966c0a159c9fad591ab1777240bc5d22fce966c1ff879d70440794ed4bf6711fe17c997c5b4fa2d3545c1bfa307e84ac81aee83fffa80e3fad21fd065b9ef5737866194dc2f67efd8756a14031b12df95dcc066482fd603a838399e3b2b7b6d3b3547a73098c10ba86bcbef3109097582d5c5ba808269944baa9a34b88df7de780cafd2e62d76e79bda87ba3186a263c74446ef6f0c80a208b20aa4877fae450d2df05300fc4274e9fd0ae7e69071a029ae7a6f5230df936a1842ed57246a7fef30b5c2cadcd5b9b32d065f55b609af7f56354fa02bf80ee6c8d10e3d2c44ef8aa5c0f43c1a0b1f0a86f5fba043c41042fabc84b9d941ce4c601475d619942921e50de8\"}
+D, [2024-01-04T19:11:34.895842 #157033] DEBUG -- : {"RSLT_CD":"9900","STS":"","RESP_DATA":[{"TR_CD":"2300","TXT_NO":"20121191134E2ZL","SCH_DATE":"20240104"}],"RSLT_MSG":"요청완료."}
+
+ARS 결과 확인 요청(l/gateway/ars_app.jsp)
+I, [2024-01-04T19:11:53.829774 #157033]  INFO -- : {"Content-Type"=>"application/x-www-form-urlencoded; charset=UTF-8", "User-Agent"=>"Faraday v0.15.4", "Traceparent"=>"00-8a0d75df057bc17c7f872b30a90632bd-6f227599e16295d1-01", "Tracestate"=>"es=s:1.0", "Elastic-Apm-Traceparent"=>"00-8a0d75df057bc17c7f872b30a90632bd-6f227599e16295d1-01"}, body="JSONData={\"SECR_KEY\":\"UgM4MrHcgcIEqobSlc9F\",\"TR_CD\":\"2310\",\"ORG_CD\":\"20121\",\"TXT_NO\":\"20121191153KGHX\",\"RSLT_SCH_DATE\":\"20240104\",\"RSLT_TXT_NO\":\"20121191134E2ZL\"}
+
+D, [2024-01-04T19:11:53.944529 #157033] DEBUG -- : {:RSLT_CD=>"9913", :RESP_DATA=>[{:TR_CD=>"", :TXT_NO=>""}], :RSLT_MSG=>"인증번호 값이 미입력되었습니다."}
 ```
