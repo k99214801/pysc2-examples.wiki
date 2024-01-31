@@ -1,2 +1,4 @@
 ```
+#<struct Faraday::Request method=:get, path=nil, params={"identification_number1"=>"860826", "identification_number2"=>"8zo8kHZSwVdzMeNnxcQzpg==$1PTb3CNCRYRot6duyoSe8w==", "issue_date"=>"20080911", "user_id"=>360}, headers={"User-Agent"=>"Faraday v0.15.4", "Traceparent"=>"00-338ef19b6da88bd90038f26369ff9087-12a2f4654aee334b-01", "Tracestate"=>"es=s:1.0", "Elastic-Apm-Traceparent"=>"00-338ef19b6da88bd90038f26369ff9087-12a2f4654aee334b-01", "Content-Type"=>"application/json", "Authorization"=>"Bearer 7e3749be37b248a714064643cf28b153"}, body=nil, options=#<Faraday::RequestOptions timeout=60>>
+I, [2024-01-31T16:14:35.136724 #170071]  INFO -- : {"timestamp"=>"2024-01-31T07:14:35.134+0000", "status"=>404, "error"=>"Not Found", "message"=>"No message available", "path"=>"/card/customer/360/identity"}
 ```
