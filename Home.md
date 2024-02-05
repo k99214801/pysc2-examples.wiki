@@ -1,3 +1,2 @@
 ```
-[CARD_ISSUANCE_AGENT] REQUEST : Header({:"Content-Type"=>"application/json;charset=UTF-8"}), POST /card-api/v1.0/cards/4461665:reissue?=>{:pin=>"ENC(PQei1KznEBPEnnXaWIj1tw==)", :placeType=>"HOME", :addressType=>"ROAD_NAME_ADDRESS", :zipCode=>"ENC(P2i/N8CMaY90ZPEBFJurJg==)", :address=>"ENC(mCR+qxuVvvhRCo6Fzghqd7vrdD8ARhBYF/yXjTFGhSIReD/2+cd7Dybri5STqPn7)", :detailAddress=>"ENC(X2Tl0Z0bDN6S1M0raID+8w==)", :englishFirstName=>"ENC(kkCYKTJ43NjPHO8TUs7nkw==)", :englishSurName=>"ENC(B/MIgcf+b0KvcI0+ZJEq8Q==)", :addressPhoneNumber=>"ENC(ZoPtY0FeIRtEFrMIn8NI5w==)", :isNotOwnerReceivedAgreement=>true, :accountId=>nil, :cardIdToChangePin=>4461658}, Response({:code=>10110, :message=>"Applied Age is invalid(신청 불가 나이입니다. 17세 이상 신청 가능합니다.)"}, 실행 시간: 0.09056481719017029초)
 ```
